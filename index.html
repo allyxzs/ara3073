@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 3073 · Myth Chronicler · Villains</title><meta name="description" content="Shadows, schemes, and the foes every great story needs.">
+<style>
+:root{--c:#581c87;--soft:#f3e8ff}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}button.done{opacity:.45}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.tl{border-left:4px solid var(--c);margin-left:.6rem;padding-left:1rem}.tl div{margin:.6rem 0}
+</style></head><body class="layout3">
+<header><div class="icon">🦹</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="villains"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 3073 · <a href="https://allyxzs.github.io/ara3099/" id="home"></a></footer>
+<script>
+const D={"num": 3073, "role": 3, "theme": "villains", "kind": "sheet", "content": {"name": {"en": "Villains", "pt": "Vilões", "es": "Villanos"}, "tagline": {"en": "Shadows, schemes, and the foes every great story needs.", "pt": "Sombras, planos e os inimigos de que toda grande história precisa.", "es": "Sombras, planes y los enemigos que toda gran historia necesita."}, "facts": [{"en": "Count Dracula is a fictional vampire created by Bram Stoker in his 1897 novel Dracula; he was partly inspired by tales of the historical Vlad the Impaler.", "pt": "O Conde Drácula é um vampiro fictício criado por Bram Stoker em seu romance Drácula, de 1897; ele foi parcialmente inspirado por relatos do histórico Vlad, o Empalador.", "es": "El conde Drácula es un vampiro ficticio creado por Bram Stoker en su novela Drácula, de 1897; se inspiró en parte en relatos del histórico Vlad el Empalador."}, {"en": "Professor Moriarty, the criminal mastermind in Arthur Conan Doyle's Sherlock Holmes stories, first appeared in 'The Final Problem' in 1893.", "pt": "O professor Moriarty, a mente criminosa nas histórias de Sherlock Holmes de Arthur Conan Doyle, apareceu pela primeira vez em 'O Problema Final', em 1893.", "es": "El profesor Moriarty, la mente criminal en las historias de Sherlock Holmes de Arthur Conan Doyle, apareció por primera vez en «El problema final», en 1893."}, {"en": "In Mary Shelley's 1818 novel Frankenstein, the creature is not named Frankenstein — that is the surname of its creator, Victor Frankenstein.", "pt": "No romance Frankenstein, de Mary Shelley (1818), a criatura não se chama Frankenstein — esse é o sobrenome de seu criador, Victor Frankenstein.", "es": "En la novela Frankenstein, de Mary Shelley (1818), la criatura no se llama Frankenstein: ese es el apellido de su creador, Victor Frankenstein."}, {"en": "The Wicked Witch of the West comes from L. Frank Baum's 1900 novel The Wonderful Wizard of Oz; her green skin was popularized by the 1939 film.", "pt": "A Bruxa Má do Oeste vem do romance O Maravilhoso Mágico de Oz (1900), de L. Frank Baum; sua pele verde foi popularizada pelo filme de 1939.", "es": "La Bruja Mala del Oeste procede de la novela El maravilloso mago de Oz (1900), de L. Frank Baum; su piel verde se popularizó con la película de 1939."}, {"en": "Long John Silver, the charming one-legged pirate cook in Treasure Island (1883), helped shape the popular image of pirates with parrots and peg legs.", "pt": "Long John Silver, o encantador cozinheiro pirata de uma perna só em A Ilha do Tesouro (1883), ajudou a formar a imagem popular de piratas com papagaios e pernas de pau.", "es": "Long John Silver, el encantador cocinero pirata de una sola pierna en La isla del tesoro (1883), ayudó a formar la imagen popular de piratas con loros y patas de palo."}, {"en": "A good fictional villain usually has a clear motive — revenge, power, fear, or a twisted idea of justice — which makes the conflict believable.", "pt": "Um bom vilão fictício geralmente tem um motivo claro — vingança, poder, medo ou uma ideia distorcida de justiça — o que torna o conflito convincente.", "es": "Un buen villano ficticio suele tener un motivo claro —venganza, poder, miedo o una idea retorcida de justicia— que hace creíble el conflicto."}], "quiz": [{"q": {"en": "Who created Count Dracula in the 1897 novel?", "pt": "Quem criou o Conde Drácula no romance de 1897?", "es": "¿Quién creó al conde Drácula en la novela de 1897?"}, "options": [{"en": "Mary Shelley", "pt": "Mary Shelley", "es": "Mary Shelley"}, {"en": "Bram Stoker", "pt": "Bram Stoker", "es": "Bram Stoker"}, {"en": "L. Frank Baum", "pt": "L. Frank Baum", "es": "L. Frank Baum"}], "answer": 1}, {"q": {"en": "In Frankenstein (1818), Frankenstein is the name of…", "pt": "Em Frankenstein (1818), Frankenstein é o nome de…", "es": "En Frankenstein (1818), Frankenstein es el nombre de…"}, "options": [{"en": "The creature", "pt": "A criatura", "es": "La criatura"}, {"en": "The castle", "pt": "O castelo", "es": "El castillo"}, {"en": "The creator, Victor", "pt": "O criador, Victor", "es": "El creador, Victor"}], "answer": 2}, {"q": {"en": "Moriarty is the nemesis of which detective?", "pt": "Moriarty é o arqui-inimigo de qual detetive?", "es": "¿Moriarty es el némesis de qué detective?"}, "options": [{"en": "Sherlock Holmes", "pt": "Sherlock Holmes", "es": "Sherlock Holmes"}, {"en": "Odysseus", "pt": "Odisseu", "es": "Odiseo"}, {"en": "Long John Silver", "pt": "Long John Silver", "es": "Long John Silver"}], "answer": 0}], "items": [{"name": {"en": "The Mastermind", "pt": "A Mente Criminosa", "es": "La Mente Criminal"}, "detail": {"en": "Plans everything from the shadows, like Moriarty; the hero must outthink, not just outfight, them.", "pt": "Planeja tudo das sombras, como Moriarty; o herói precisa vencer no pensamento, não só na luta.", "es": "Lo planea todo desde las sombras, como Moriarty; el héroe debe vencer pensando, no solo luchando."}}, {"name": {"en": "The Tyrant", "pt": "O Tirano", "es": "El Tirano"}, "detail": {"en": "Rules by fear and wants total control; stories often end with the people rising against them.", "pt": "Governa pelo medo e quer controle total; as histórias muitas vezes terminam com o povo se levantando contra ele.", "es": "Gobierna con miedo y quiere control total; las historias a menudo terminan con el pueblo alzándose contra él."}}, {"name": {"en": "The Trickster Villain", "pt": "O Vilão Trapaceiro", "es": "El Villano Astuto"}, "detail": {"en": "Charming, funny, and untrustworthy — like Long John Silver, whose smile hides a scheme.", "pt": "Encantador, engraçado e não confiável — como Long John Silver, cujo sorriso esconde um plano.", "es": "Encantador, gracioso y poco fiable, como Long John Silver, cuya sonrisa esconde un plan."}}, {"name": {"en": "The Monster", "pt": "O Monstro", "es": "El Monstruo"}, "detail": {"en": "A creature feared for its form, though some stories reveal it has feelings and a sad past.", "pt": "Uma criatura temida por sua forma, embora algumas histórias revelem que ela tem sentimentos e um passado triste.", "es": "Una criatura temida por su forma, aunque algunas historias revelan que tiene sentimientos y un pasado triste."}}, {"name": {"en": "The Fallen Hero", "pt": "O Herói Caído", "es": "El Héroe Caído"}, "detail": {"en": "Once good, now corrupted by pride, loss, or power; the tragedy is who they used to be.", "pt": "Antes bom, agora corrompido pelo orgulho, pela perda ou pelo poder; a tragédia é quem ele já foi.", "es": "Antes bueno, ahora corrompido por el orgullo, la pérdida o el poder; la tragedia es quién solía ser."}}, {"name": {"en": "The Witch", "pt": "A Bruxa", "es": "La Bruja"}, "detail": {"en": "A classic fairy-tale villain wielding spells and curses, from the Wicked Witch of the West to storybook hags.", "pt": "Uma vilã clássica dos contos de fadas, com feitiços e maldições, da Bruxa Má do Oeste às bruxas dos livros de histórias.", "es": "Una villana clásica de los cuentos de hadas, con hechizos y maldiciones, desde la Bruja Mala del Oeste hasta las brujas de los cuentos."}}], "terms": [{"term": {"en": "Antagonist", "pt": "Antagonista", "es": "Antagonista"}, "def": {"en": "The character who opposes the protagonist; not always evil, but always in the way.", "pt": "O personagem que se opõe ao protagonista; nem sempre mau, mas sempre no caminho.", "es": "El personaje que se opone al protagonista; no siempre malvado, pero siempre en el camino."}}, {"term": {"en": "Nemesis", "pt": "Arqui-inimigo (némesis)", "es": "Némesis"}, "def": {"en": "A long-standing rival or enemy who is the hero's equal, like Moriarty to Holmes.", "pt": "Um rival ou inimigo de longa data, à altura do herói, como Moriarty para Holmes.", "es": "Un rival o enemigo de larga data, a la altura del héroe, como Moriarty para Holmes."}}, {"term": {"en": "Motive", "pt": "Motivo", "es": "Motivo"}, "def": {"en": "The reason behind a villain's actions, such as revenge, greed, or fear.", "pt": "A razão por trás das ações de um vilão, como vingança, ganância ou medo.", "es": "La razón detrás de las acciones de un villano, como la venganza, la codicia o el miedo."}}, {"term": {"en": "Redemption arc", "pt": "Arco de redenção", "es": "Arco de redención"}, "def": {"en": "A storyline in which a villain changes, makes amends, and becomes good.", "pt": "Uma trama em que um vilão muda, repara seus erros e se torna bom.", "es": "Una trama en la que un villano cambia, enmienda sus errores y se vuelve bueno."}}]}, "str": {"en": {"facts": "Facts & lore", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Creative tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "generate": "Generate", "again": "Generate another", "seed": "Seed word (optional)", "name": "Name", "title": "Title", "detail": "Detail", "date": "Date", "add": "Add entry", "records": "My journal", "remove": "Remove", "question": "Ask a fictional question…", "oracleNote": "Fictional oracle for fun and storytelling — not a prediction.", "mapNote": "Imaginary map generated from your seed.", "power": "Power", "wisdom": "Wisdom", "courage": "Courage", "mystery": "Mystery", "sheet": "Character sheet", "elements": "Elements", "copyHint": "Copy your creation into your notes to keep it."}, "pt": {"facts": "Fatos & folclore", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta criativa", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "generate": "Gerar", "again": "Gerar outro", "seed": "Palavra-semente (opcional)", "name": "Nome", "title": "Título", "detail": "Detalhe", "date": "Data", "add": "Adicionar registro", "records": "Meu diário", "remove": "Remover", "question": "Faça uma pergunta fictícia…", "oracleNote": "Oráculo fictício, para diversão e histórias — não é previsão.", "mapNote": "Mapa imaginário gerado da sua semente.", "power": "Poder", "wisdom": "Sabedoria", "courage": "Coragem", "mystery": "Mistério", "sheet": "Ficha de personagem", "elements": "Elementos", "copyHint": "Copie sua criação para as notas para guardá-la."}, "es": {"facts": "Datos y folclore", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta creativa", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "generate": "Generar", "again": "Generar otro", "seed": "Palabra semilla (opcional)", "name": "Nombre", "title": "Título", "detail": "Detalle", "date": "Fecha", "add": "Añadir registro", "records": "Mi diario", "remove": "Quitar", "question": "Haz una pregunta ficticia…", "oracleNote": "Oráculo ficticio, para divertirse e inventar historias: no es una predicción.", "mapNote": "Mapa imaginario generado desde tu semilla.", "power": "Poder", "wisdom": "Sabiduría", "courage": "Valor", "mystery": "Misterio", "sheet": "Ficha de personaje", "elements": "Elementos", "copyHint": "Copia tu creación en tus notas para guardarla."}}, "toolTitle": {"en": "Villain sheet", "pt": "Ficha de vilão", "es": "Ficha de villano"}, "roleNames": {"en": "Myth Chronicler", "pt": "Cronista dos Mitos", "es": "Cronista de los Mitos"}};
+const NS='ara3073:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function elementsHTML(){return '<h3>'+S().elements+'</h3>'+C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong><br>${escH(i.detail[lang])}</div>`).join('')+'<h3>'+S().facts+'</h3>'+C().terms.map(t=>`<div class="card"><strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</div>`).join('')}
+const SYL=['ara','bel','cor','dra','el','fen','gal','hal','ith','jor','kel','lum','mir','nor','or','pel','quel','rin','sel','thor','ul','vel','wyn','yor','zel','an','is','on','ia','ea'];
+function seeded(str){let h=2166136261;for(const c of String(str)){h^=c.codePointAt(0);h=Math.imul(h,16777619)}return()=>{h=Math.imul(h^h>>>15,2246822507);h^=h>>>13;return(h>>>0)/4294967296}}
+function makeName(r){const n=2+Math.floor(r()*2);let s='';for(let i=0;i<n;i++)s+=SYL[Math.floor(r()*SYL.length)];return s[0].toUpperCase()+s.slice(1)}
+function pick(r,a){return a[Math.floor(r()*a.length)]}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='gen'||k==='story'){
+  el.innerHTML=`<label>${S().seed} <input id="seed"></label><button id="gen">${S().generate}</button><div class="card" id="out"></div><p><small>${S().copyHint}</small></p>${elementsHTML()}`;
+  $('gen').onclick=()=>{const r=seeded(($('seed').value||Math.random())+D.num);const i=pick(r,C().items),t=pick(r,C().terms),f=pick(r,C().facts)[lang];
+   $('out').innerHTML=`<strong>${makeName(r)}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}<br><em>${escH(t.term[lang])}: ${escH(t.def[lang])}</em><br>${escH(f)}`};
+ }
+ else if(k==='journal'){
+  el.innerHTML=`<label>${S().date} <input id="d1" type="date"></label><label>${S().title} <input id="t1"></label><label>${S().detail} <input id="t2"></label>
+  <button id="add">${S().add}</button> <button id="gen" class="ghost">${S().generate}</button><div class="card" id="out"></div><h3>${S().records}</h3><ul id="list"></ul>${elementsHTML()}`;
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'journal')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.d||'')}</strong> ${escH(r.t)} — ${escH(r.x)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'journal',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'journal')||'[]');
+   a.unshift({d:$('d1').value,t:$('t1').value,x:$('t2').value});localStorage.setItem(NS+'journal',JSON.stringify(a));$('t1').value=$('t2').value='';draw()};
+  $('gen').onclick=()=>{const r=seeded(Math.random()+D.num);const i=pick(r,C().items);$('out').textContent=i.name[lang]+': '+i.detail[lang]};
+  draw();
+ }
+ else if(k==='sheet'){
+  el.innerHTML=`<label>${S().name} <input id="nm"></label><label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])}</option>`).join('')}</select></label>
+  ${['power','wisdom','courage','mystery'].map(a=>`<label>${S()[a]} <input type="range" id="st-${a}" min="1" max="10" value="5"> <span id="v-${a}">5</span></label>`).join('')}
+  <button id="gen">${S().generate}</button><div class="card" id="out"></div><p><small>${S().copyHint}</small></p>${elementsHTML()}`;
+  ['power','wisdom','courage','mystery'].forEach(a=>$('st-'+a).oninput=e=>$('v-'+a).textContent=e.target.value);
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const r=seeded(($('nm').value||'x')+D.num);
+   const stats=['power','wisdom','courage','mystery'].map(a=>S()[a]+' '+'★'.repeat(+$('st-'+a).value)).join(' · ');
+   $('out').innerHTML=`<strong>${escH($('nm').value||makeName(r))}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}<br>${stats}`};
+ }
+ else if(k==='map'){
+  el.innerHTML=`<label>${S().seed} <input id="seed"></label><button id="gen">${S().generate}</button><p><small>${S().mapNote}</small></p><div id="map"></div><div class="card" id="out"></div>${elementsHTML()}`;
+  const draw=()=>{const r=seeded(($('seed').value||'ara')+D.num);const cells=[];
+   const glyphs=['·','·','🌲','⛰️','🌊','🏰','✨','🌀','💎','🌙'];
+   for(let y=0;y<10;y++){let row='';for(let x=0;x<16;x++)row+=pick(r,glyphs)+' ';cells.push(row)}
+   $('map').innerHTML=`<pre style="font-size:1.15rem;line-height:1.5;overflow-x:auto;background:#111827;color:#e5e7eb;padding:1rem;border-radius:12px">${cells.join(String.fromCharCode(10))}</pre>`;
+   const i=pick(r,C().items);$('out').innerHTML=`<strong>${makeName(r)}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}`};
+  $('gen').onclick=draw;draw();
+ }
+ else if(k==='oracle'){
+  el.innerHTML=`<label>${S().question} <input id="q1" style="width:100%"></label><button id="gen">${S().generate}</button>
+  <div class="card" id="out"></div><p><small>${S().oracleNote}</small></p>${elementsHTML()}`;
+  $('gen').onclick=()=>{const r=seeded(($('q1').value||Math.random())+D.num+Date.now()%7);const i=pick(r,C().items),t=pick(r,C().terms);
+   $('out').innerHTML=`🔮 <strong>${escH(i.name[lang])}</strong><br>${escH(i.detail[lang])}<br><em>${escH(t.term[lang])}: ${escH(t.def[lang])}</em>`};
+ }
+ else if(k==='maze'){
+  el.innerHTML=`<button id="gen">${S().again}</button><div id="maze" style="font-size:1.3rem;line-height:1.35;margin-top:.6rem"></div><p id="msg"></p>${elementsHTML()}`;
+  let grid=[],px=1,py=1;
+  const draw=()=>{$('maze').innerHTML=grid.map((row,y)=>row.map((c,x)=>(x===px&&y===py)?'🧙':c).join('')).join('<br>')};
+  const build=()=>{const W=15,H=11;grid=Array.from({length:H},()=>Array(W).fill('⬛'));
+   const r=seeded(Math.random()+D.num);const stack=[[1,1]];grid[1][1]='⬜';
+   while(stack.length){const [x,y]=stack[stack.length-1];const dirs=[[2,0],[-2,0],[0,2],[0,-2]].filter(([dx,dy])=>x+dx>0&&x+dx<W-1&&y+dy>0&&y+dy<H-1&&grid[y+dy][x+dx]==='⬛');
+    if(!dirs.length){stack.pop();continue}const [dx,dy]=pick(r,dirs);grid[y+dy/2][x+dx/2]='⬜';grid[y+dy][x+dx]='⬜';stack.push([x+dx,y+dy])}
+   grid[H-2][W-2]='💎';px=1;py=1;$('msg').textContent='';draw()};
+  $('gen').onclick=build;build();
+  el.tabIndex=0;el.onkeydown=e=>{const d={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];if(!d)return;e.preventDefault();
+   const nx=px+d[0],ny=py+d[1];if(grid[ny]&&grid[ny][nx]!=='⬛'){px=nx;py=ny;draw();if(grid[py][px]==='💎')$('msg').textContent='💎 '+S().correct}};
+ }
+ else if(k==='hunt'){
+  el.innerHTML=`<button id="gen">${S().generate}</button><div class="card" id="out"></div><div id="opts"></div><p id="msg"></p>${elementsHTML()}`;
+  let target=0,step=0;
+  const start=()=>{step=0;const r=seeded(Math.random()+D.num);target=Math.floor(r()*C().items.length);next()};
+  const next=()=>{const i=C().items[target];$('out').textContent=(step+1)+'/3 — '+i.detail[lang];
+   $('opts').innerHTML=C().items.map((it,x)=>`<button data-x="${x}" class="ghost">${escH(it.name[lang])}</button>`).join('');
+   $('opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(+b.dataset.x===target){step++;$('msg').textContent=S().correct;
+     if(step>=3){$('out').textContent='💎 '+S().correct;$('opts').innerHTML=''}else{target=(target+1+Math.floor(Math.random()*5))%C().items.length;next()}}
+    else $('msg').textContent=S().wrong})};
+  $('gen').onclick=start;start();
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>
